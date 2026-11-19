@@ -1,0 +1,39 @@
+table {
+    border-collapse: collapse;
+    border: 2px solid rgb(35, 37, 70);
+    font-family: "Times New Roman", serif;
+    font-size: 18px;
+}
+
+td, th {
+    border: 1px dotted black;
+    padding: 2px 4px;
+    text-align: left;
+}
+
+td.tekstcentraal {
+    background-color: rgb(170, 170, 200);
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+th {
+    color: rgb(200, 190, 240);
+    background-color: rgb(35, 37, 70);
+}
+td:first-child,
+td:last-child {
+    background-color: rgb(255, 220, 220);
+}
+td.tekstcentraal {
+    background-color: rgb(170, 170, 200);
+}
+
+td.andere-maand {
+    color: rgb(170, 170, 170);
+    background-color: rgb(200, 200, 200);
+}
+
+td.feestdag {
+    background-color: rgb(250, 120, 120);
+}
