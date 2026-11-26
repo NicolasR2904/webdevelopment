@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, Helvetica, Arial, sans-serif;
+    font-size: 1.2em;
+}
+
+#wrapper {
+    width: 95%;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+}
+
+h1 {
+    font-size: 150%;
+    color: rgb(0 126 126);
+}
+
+h2 {
+    font-size: 130%;
+    color: rgb(0 126 126);
+}
+
+#content {
+    float: left;
+    width: 70%;
+    padding-right: 20px;
+}
+
+#elixirs {
+    float: right;
+    width: 30%;
+    padding: 70px 15px 15px 15px;
+    text-align: center;
+    border: 1px solid #a7cece;
+    background: url(../images/cocktail.gif) repeat-x top;
+}
+
+#elixirs h1 {
+    color: #333333;
+}
+
+.geel {
+    color: #e6a800;
+}
+
+.bruin {
+    color: #8b5a2b;
+}
+
+.rood {
+    color: #cc0033;
+}
+
+.brown a:hover {
+    background-color: saddlebrown;
+    color: white;
+}
+
+.color {
+    display: block;
+    margin: 30px;
+    padding: 20px;
+    color: #444444;
+    background-color: #a7cece;
+    border: dotted white;
+    font-style: italic;
+}
+
+.color img {
+    float: left;
+    margin-right: 15px;
+}
+
+#guarantee {
+    color: #444444;
+    font-style: italic;
+}
+
+.cd {
+    font-style: italic;
+}
+
+.artist {
+    font-weight: bold;
+}
+
+footer {
+    clear: both;
+    text-align: center;
+    font-size: 50%;
+    padding-top: 20px;
+}
