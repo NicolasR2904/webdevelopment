@@ -1,0 +1,119 @@
+body {
+    width: 95%;
+    margin: 0 auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    position: relative;
+    height: 200px;
+    background-image: url("../images/bgsky3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    color: darkblue;
+    font-weight: bold;
+}
+header p {
+    margin: 0;
+    padding-top: 10px;
+}
+.bovenstetitel {
+    font-size: 300%;
+    font-style: italic;
+}
+.onderstetitel {
+    font-size: 240%;
+}
+.fotoheader {
+    position: absolute;
+    right: 250px;
+    bottom: 60px;
+    z-index: 1;
+}
+
+.news {
+    box-sizing: border-box;
+    width: 25%;
+    float: right;
+    background-color: #dddddd;
+    border: 1px solid #999999;
+    color: #666666;
+    font-size: 90%;
+}
+.news p {
+    margin: 10px;
+}
+h3 {
+    margin: 0;
+    background-color: blue;
+    color: white;
+    text-align: center;
+    font-size: 120%;
+}
+
+.main {
+    box-sizing: border-box;
+    width: 75%;
+    padding-right: 10px;
+}
+
+.logo {
+    float: left;
+    margin: 20px 20px 0 20px;
+}
+.tekstmain {
+    margin: 20px 30px 20px 0;
+    background-color: white;
+    color: black;
+    text-align: justify;
+}
+.blauwetekst {
+    color: blue;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.gallery {
+    clear: left;
+    background-color: #999999;
+    padding-bottom: 20px;
+}
+.foto {
+    display: inline-block;
+    margin: 20px 0 0 20px;
+    padding: 10px;
+    background-color: white;
+    border: 1px dotted #999999;
+}
+.foto img {
+    display: block;
+    width: 180px;
+    height: 180px;
+}
+
+footer {
+    clear: both;
+    background-color: #666666;
+    color: white;
+}
+footer a {
+    color: white;
+}
+footer a:hover {
+    color: red;
+}
+.footerlinks,
+.footerrechts {
+    margin-left: 120px;
+    line-height: 2em;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.copytekst {
+    text-align: center;
+    background-color: white;
+    color: black;
+}

@@ -1,0 +1,23 @@
+body {
+    font-size: 1.25em;
+}
+
+article {
+    margin: 10px;
+    border: 1px solid #000;
+    overflow: hidden;
+}
+
+article p {
+    margin-top: 0;
+}
+
+.links {
+    float: left;
+    margin-right: 10px;
+}
+
+.rechts {
+    float: right;
+    margin-left: 10px;
+}
