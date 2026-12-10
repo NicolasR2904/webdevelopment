@@ -1,0 +1,15 @@
+img{
+    height: 100px;
+    width: 100px;
+    background-color: transparent;
+    margin-top: 17px;
+}
+header{
+    background-color:#e1e1e1;
+}
+.blauweachtergrond{
+    background-color: lightblue;
+}
+h2{
+    font-weight: bold;
+}

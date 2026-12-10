@@ -1,0 +1,14 @@
+.row > div {
+    min-height: 60px;
+    margin-bottom: 15px;
+    background-clip: content-box;
+    text-align: center;
+}
+
+.licht {
+    background-color: #dcdfe6;
+}
+
+.donker {
+    background-color: #aab1b8;
+}
